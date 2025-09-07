@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial;
+    margin: 0;
+    color: #3b033f;
+}
+.header {
+    padding: 60px;
+    text-align: center;
+    background: #77dcc5;
+    color: #3b033f;
+}
+.navbar {
+    display: flex;
+    background-color: #3d0342;
+}
+.navbar a {
+    color: #ffffff;
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: center;
+}
+.navbar a:hover {
+    background-color: #eebdee;
+    color: #57085e;
+}
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+.side {
+    flex: 30%;
+    background-color: #f5e9f5;
+    padding: 20px;
+}
+.main {
+    flex: 70%;
+    background-color: #efe8ef;
+    padding: 20px;
+}
+.fakeimg {
+    background-color: #eebdee;
+    width: 100%;
+    padding: 20px;
+}
+.fakeimg img:hover{
+    opacity: 0.5;
+}
+.fakeimg1 img{
+    border-radius: 50%;
+    opacity: 0.5;
+}
+.fakeimg1 img:hover{
+    opacity: 1;
+    transform: translateX(95%);
+}
+.fakeimg1{
+    background-color: #efc8ef;
+border-radius: 25px;
+
+}
+.fakeimg2{
+    background-color: #eebdee;
+    width: 100%;
+    padding: 20px;
+}
+.footer {
+    padding: 20px;
+    text-align: center;
+    background: #a7e7e0;
+
+}
+.footer :hover{
+    opacity: 0.8;
+    color: #094820;
+}
+.footer img{
+  width: 5%;
+    height:30%;
+    border-radius: 50%;
+
+}
+@media screen and (max-width: 700px){
+    .row.navbar {
+        flex-direction: column;
+    }
+}
+
